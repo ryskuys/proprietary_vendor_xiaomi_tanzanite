@@ -6,6 +6,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/tanzanite
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/tanzanite/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/AbnormalDisplayLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/AbnormalDisplayLog_dynamic.xml \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/AudioLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/AudioLog_dynamic.xml \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
@@ -122,6 +123,115 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param/Volume_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Volume_AudioParam.xml \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param/Volume_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Volume_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/AudioParamOptions_mgvi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/AudioParamOptions_mgvi.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/AudioParamOptions_vext.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/BtInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/BtInfo_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/BtInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/BtInfo_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/HpImpedance_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/HpImpedance_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/HpImpedance_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/HpImpedance_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/MicInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/MicInfo_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/MicInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/MicInfo_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackACF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackACF_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackACF_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackACF_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackDRC_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackDRC_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackDRC_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackDRC_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackHCF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackHCF_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackHCF_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackHCF_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackVolAna_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackVolAna_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackVolAna_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackVolAna_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackVolDigi_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackVolDigi_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackVolDigi_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackVolDigi_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackVolUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/PlaybackVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/PlaybackVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Playback_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Playback_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Playback_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Playback_ParamTreeView.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Playback_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Playback_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordDMNR_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordDMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordFIR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordFIR_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordFIR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordFIR_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordVolUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordVol_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RecordVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RecordVol_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Record_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Record_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Record_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Record_ParamTreeView.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Record_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Record_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RingbackVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RingbackVolUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RingbackVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RingbackVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RingbackVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RingbackVol_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/RingbackVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/RingbackVol_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SmartPa_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SmartPa_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SmartPa_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SmartPa_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SoundEnhancement_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SoundEnhancement_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SoundEnhancement_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SoundEnhancement_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechDMNR_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechDMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechEchoRef_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechEchoRef_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechEchoRef_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechEchoRef_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechGeneral_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechGeneral_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechMagiClarity_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechMagiClarity_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechMagiClarity_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechMagiClarity_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechNetwork_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechNetwork_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechNetwork_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechNetwork_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechVolUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechVol_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/SpeechVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/SpeechVol_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Speech_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Speech_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Speech_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Speech_ParamTreeView.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Speech_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Speech_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/USBCall_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/USBCall_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/USBCall_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/USBCall_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/USBDevice_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/USBDevice_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/USBDevice_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/USBDevice_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Ultrasound_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Ultrasound_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Ultrasound_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Ultrasound_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/UplinkConfiguration_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/UplinkConfiguration_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/UplinkConfiguration_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/UplinkConfiguration_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPDMNR_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPDMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPGeneral_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPGeneral_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPVolUI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPVol_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPVol_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIP_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIP_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIP_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIP_ParamTreeView.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIP_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIP_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2DMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2DMNR_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2DMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2DMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2General_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2General_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2General_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2General_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2UI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2UI_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2UI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2UI_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2_ParamTreeView.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoIPv2_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoIPv2_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWDspAec_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWDspAec_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWDspAec_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWDspAec_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWEngineFeature_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWEngineFeature_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWEngineFeature_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWEngineFeature_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWHwVad_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWHwVad_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWHwVad_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWHwVad_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWMicSetting_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWMicSetting_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWMicSetting_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWMicSetting_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWVoiceCommand_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWVoiceCommand_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VoWVoiceCommand_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VoWVoiceCommand_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VolumeGainMapUL_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VolumeGainMapUL_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VolumeGainMapUL_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VolumeGainMapUL_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VolumeGainMap_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VolumeGainMap_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/VolumeGainMap_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/VolumeGainMap_ParamUnitDesc.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Volume_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Volume_AudioParam.xml \
+    vendor/xiaomi/tanzanite/proprietary/vendor/etc/audio_param_eea/Volume_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_eea/Volume_ParamUnitDesc.xml \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/camera/anc_fullhdr_algo_cache:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc_fullhdr_algo_cache \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/camera/anc_fullhdr_binary_cache:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc_fullhdr_binary_cache \
     vendor/xiaomi/tanzanite/proprietary/vendor/etc/camera/anc_fullhdr_model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc_fullhdr_model \
@@ -612,7 +722,6 @@ PRODUCT_PACKAGES += \
     HEVCSecureVdecCA \
     VP9SecureVdecCA \
     libAVCSecureVencCA \
-    libadpcmdec_mtk \
     libaedv \
     libbwc \
     libgz_gp_client \
@@ -620,7 +729,6 @@ PRODUCT_PACKAGES += \
     libion_mtk \
     libion_ulit \
     libladder \
-    libmp3dec_mtk \
     libmtkcutils \
     libmtkproperty \
     libmtkrillog \
@@ -972,11 +1080,6 @@ PRODUCT_PACKAGES += \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
-    libcodec2_soft_mtk_alacdec \
-    libcodec2_soft_mtk_apedec \
-    libcodec2_soft_mtk_imaadpcmdec \
-    libcodec2_soft_mtk_mp3dec \
-    libcodec2_soft_mtk_msadpcmdec \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
     libcom.xiaomi.metadatautils \
@@ -1602,8 +1705,32 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.videotelephony@1.0_vendor \
     vendor.xiaomi.sensor.citsensorservice@1.1 \
     vendor.xiaomi.sensor.citsensorservice@2.0 \
+    libcomutils \
+    libimsma \
+    libimsma_adapt \
+    libimsma_rtp \
+    libimsma_socketwrapper \
+    libmtk_vt_service \
+    libmtk_vt_wrapper \
+    libsignal \
+    libsink-mtk \
+    libsource \
+    libvcodec_cap \
+    libvcodec_capenc \
+    libvt_avsync \
+    vendor.mediatek.hardware.videotelephony-V1-ndk \
+    vendor.mediatek.hardware.videotelephony@1.0 \
     JVFactoryTest_O7 \
     goodix_sz_miui \
+    ImsService \
+    mediatek-common \
+    mediatek-framework \
+    mediatek-ims-base \
+    mediatek-ims-common \
+    mediatek-ims-extension-plugin \
+    mediatek-telecom-common \
+    mediatek-telephony-base \
+    mediatek-telephony-common \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.security.keymint-service.mitee.xml \
     android.hardware.security.secureclock-service.mitee.xml \
@@ -1658,4 +1785,5 @@ PRODUCT_PACKAGES += \
     volte_ua \
     wlan_assistant \
     wmt_launcher \
-    wmt_loader
+    wmt_loader \
+    vtservice
