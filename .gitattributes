@@ -1,0 +1,8 @@
+proprietary/**/*.img filter=lfs diff=lfs merge=lfs -text
+proprietary/**/*.bin filter=lfs diff=lfs merge=lfs -text
+proprietary/**/*.so filter=lfs diff=lfs merge=lfs -text
+proprietary/**/*.ko filter=lfs diff=lfs merge=lfs -text
+proprietary/**/*.mbn filter=lfs diff=lfs merge=lfs -text
+proprietary/**/*.apk filter=lfs diff=lfs merge=lfs -text
+proprietary/**/*.apex filter=lfs diff=lfs merge=lfs -text
+radio/**/*.img filter=lfs diff=lfs merge=lfs -text
